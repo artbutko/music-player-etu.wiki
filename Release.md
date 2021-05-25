@@ -14,4 +14,5 @@ OS X будет отображать папку Release_OS_X как исполн
 ### Демонстрация
 https://github.com/artbutko/music-player-etu/blob/main/videos/Iteration%20%233.wmv  
 https://github.com/artbutko/music-player-etu/blob/main/videos/Mac%20OS%20release.mov  
-Это два видео-демо запуска приложения на разных платформах. 
+Это два видео-демо запуска приложения на разных платформах.  
+Все основные требования (воспроизведение, перемотка, плейлисты, визуализация) были выполнены
