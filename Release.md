@@ -12,6 +12,6 @@
 OS X будет отображать папку Release_OS_X как исполняемое приложение (но сам по себе исполняемый файл - https://github.com/artbutko/music-player-etu/blob/main/bin/Release_OS_X/Mp3Player.app/Contents/MacOS/Mp3Player)
 
 ### Демонстрация
-https://github.com/artbutko/music-player-etu/blob/main/videos/Iteration%20%233.wmv
+https://github.com/artbutko/music-player-etu/blob/main/videos/Iteration%20%233.wmv  
 https://github.com/artbutko/music-player-etu/blob/main/videos/Mac%20OS%20release.mov
 Это два видео-демо запуска приложения на разных платформах. 
